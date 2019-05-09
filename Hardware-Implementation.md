@@ -36,7 +36,7 @@ An isolated zero-crossing circuit is built in this system. Figure 3.3 shows the 
 <p align='center'>
 Figure 3.3: Isolated zero-crossing schematic.
 </p>
-Component selection is discussed as: D1 acts as a reverse polarity protection diode so that current will be allowed to flow through the optocoupler on the half positive and block on the negative half cycle of sinusoidal wave. Thus it must be able to sustain the peak reverse voltage expected on the mains, 240 V<sub>RMS</sub>. **IN4005** is used as its maximum repetitive reverse voltage is 600 V<sub>RMS</sub>. 
+Component selection is discussed as: D1 acts as a reverse polarity protection diode so that current will be allowed to flow through the optocoupler on the half positive and block on the negative half cycle of sinusoidal wave. Thus it must be able to sustain the peak reverse voltage expected on the mains, 240 V<sub>RMS</sub>. IN4005 is used as its maximum repetitive reverse voltage is 600 V<sub>RMS</sub>. 
 
 The LED drive current of the optocoupler is around 1.3 mA, and is defined by the 650 mV voltage drop over the 470 Ω value of R6. Increasing this current is certainly possible, but will also proportional change in other components as all the currents will proportionally scale.
 
@@ -118,7 +118,7 @@ Figure 3.10: Thermocouple and temperature sensor.
 </p>
 There are many type of thermocouple available. Each type of thermocouple is made up of different material. For instance, K-type is made up of Nickel-Chromium; J-type is made of Iron/Constantan, and T-type is made of copper/constantan. In this system, K-type thermocouple is used which is the most common one. It is inexpensive, reliable, accurate and has a wide temperature range. Its temperature range is from -270 to 1260 degree Celcius. 
 
-Thermocouple works closely with the temperature sensor. Figure 3.10b MAX6675 that is used as the temperature sensor module. The MAX6675 is a sophisticated thermocouple-to-digital converter with a built-in 12-bit analog-to-digital converter (ADC). The MAX6675 also contains cold-junction compensation sensing and correction, a digital controller, an SPI-compatible interface, and associated control logic. The MAX6675 is designed to work in conjunction with an external microcontroller. Figure 3.11 shows the wire connection of MAX6675 with the MCU.
+Thermocouple works closely with the temperature sensor. Figure 3.10b shows MAX6675 that is used as the temperature sensor module. The MAX6675 is a sophisticated thermocouple-to-digital converter with a built-in 12-bit analog-to-digital converter (ADC). The MAX6675 also contains cold-junction compensation sensing and correction, a digital controller, an SPI-compatible interface, and associated control logic. The MAX6675 is designed to work in conjunction with an external microcontroller. Figure 3.11 shows the wire connection of MAX6675 with the MCU.
 
 <p align='center'>
 <img src="https://user-images.githubusercontent.com/26379432/57437047-8df59c00-7273-11e9-99ea-161ac422dbc1.png" height="250" width="300">
