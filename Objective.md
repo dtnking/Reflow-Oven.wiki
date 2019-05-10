@@ -1,0 +1,3 @@
+The purpose of this project is to create an oven that is programmable which allows user to able to take control of when to heat up or turn off the oven, how much power to deliver to the heating elements. As it is programmable, it allows the system for further development. More features can be added to make the system more functional and useful. 
+
+The normal oven uses thermostat to control the heating element. Figure 1.1 shows the system inside the normal oven in controlling temperature.
